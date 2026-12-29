@@ -18,11 +18,11 @@ window.ULANA_WORDS = {
     kicker: "The founder", title: "The heart behind Ulana",
     name: "Jessica-Eva Flores", role: "Founder · Ulana Productions",
     paras: [
-      "Born and raised on Molokaʻi, she grew up surrounded by the traditions and values of her ʻohana. Days spent hunting, fishing, and learning to care for the land instilled in her an appreciation for a way of life that continues to shape who she is today. Culture wasn’t something she had to learn from a book or a classroom. It was simply part of everyday life, something she grew up living, practicing, and embracing without even realizing it.",
-      "Her love for hula began at just five years old, eventually leading her to her first large-scale stage performance at age nine, performing in the Hula Bowl Maui with Ka ʻOhana Aliʻi Productions. During her high school years at Lahainaluna, she continued dancing in Hawaiiana and performing annually for David Malo Day.",
-      "Her journey later brought her to Old Lahaina Luau, where she spent fourteen years as a dancer, continuing to grow in her craft and deepen her connection to cultural performance.",
-      "Over the years, that passion naturally grew beyond the stage. She spent another decade producing and performing at private events throughout Maui, while also finding her place in event planning and coordination. Along the way, she came to appreciate both sides of the experience — the magic of bringing a performance to life and all the little details that make an event memorable.",
-      "After more than twenty-five years surrounded by hula, cultural performance, hospitality, and private events, Ulana Productions became a natural extension of that journey. A place to bring together everything she’s learned, the people she’s met, and the cultures that have always been at the heart of it all."
+      "Born and raised on Molokaʻi, I grew up in an environment where culture was woven into everyday life. From learning about my ʻāina to practicing the art of hula, these early experiences sparked a passion that continued to grow over time. What started as a meaningful part of my upbringing eventually became something I felt inspired to pursue and share with others.",
+      "My love for hula began at just five years old, eventually leading me to my first large-scale stage performance at age nine, performing in the Hula Bowl Maui with Ka ʻOhana Aliʻi Productions. During my high school years at Lahainaluna, I continued dancing in Hawaiiana and performing annually for David Malo Day.",
+      "My journey later brought me to Old Lahaina Luau, where I spent fourteen years as a dancer, continuing to grow in my craft and deepen my connection to cultural performance.",
+      "Over the years, that passion naturally grew beyond the stage. I spent another decade producing and performing at private events throughout Maui, while also finding my place in event planning and coordination. Along the way, I came to appreciate both sides of the experience — the magic of bringing a performance to life and all the little details that make an event memorable.",
+      "After more than twenty-five years surrounded by hula, cultural performance, hospitality, and private events, Ulana Productions became a natural extension of that journey. A place to bring together everything I’ve learned, the people I’ve met, and the cultures that have always been at the heart of it all."
     ],
     quote: "“Long before I ever stepped on stage, I was just a little girl in an audience, captivated and dreaming of sharing the joy, love, and pride I felt watching others perform. That feeling never left me. It’s the very heart behind why I do what I do.”",
     quoteBy: "Jessica-Eva Flores · Founder",
@@ -50,7 +50,6 @@ window.ULANA_WORDS = {
       "Through our performance artistry, we hope to offer more than something beautiful to watch. We want our guests to feel a connection to the people, traditions, and stories behind each dance. To catch a glimpse of who we are beyond the costumes and choreography, and to experience the heart that lives within every performance.",
       "Because to us, this is more than what we do. It’s a part of who we are, where we come from, and what we hope to continue sharing with generations to come."
     ],
-    quote: "More than a performance. A part of who we are.",
   },
 
   felt: {
@@ -81,7 +80,7 @@ window.ULANA_WORDS = {
 
   /* this client's page: pictures, film and paper */
   page: {
-    cls: "sb", pdf: "Ulana-Productions-Profile.pdf", film: { length: "0:50, with sound" },
+    cls: "sb", pdf: "Ulana-Productions-Profile.pdf", film: null /* Jess, Dec 29: no film until there is a good one */,
     open: { alt: "A performer in ti leaf lei blowing a conch shell", wide: [2200, 1375], tall: [1290, 2791] },
     believe: ["two-hula.jpg", "Two hula dancers on a lawn, arms raised, smiling", 1080, 1351, "50% 74%"],
     people: ["d-hula.jpg", "A hula dancer in a haku lei, laughing as she dances at night", 900, 1350, "50% 34%"],
