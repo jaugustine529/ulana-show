@@ -81,7 +81,7 @@ window.ULANA_WORDS = {
 
   /* this client's page: pictures, film and paper */
   page: {
-    cls: "cruise", pdf: "Ulana-Productions-Profile.pdf", film: { length: "0:50, with sound" },
+    cls: "sb", pdf: "Ulana-Productions-Profile.pdf", film: { length: "0:50, with sound" },
     open: { alt: "A performer in ti leaf lei blowing a conch shell", wide: [2200, 1375], tall: [1290, 2791] },
     believe: ["two-hula.jpg", "Two hula dancers on a lawn, arms raised, smiling", 1080, 1351, "50% 74%"],
     people: ["d-hula.jpg", "A hula dancer in a haku lei, laughing as she dances at night", 900, 1350, "50% 34%"],

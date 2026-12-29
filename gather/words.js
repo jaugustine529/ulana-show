@@ -88,7 +88,7 @@ window.ULANA_WORDS = {
 
   /* this client's page: pictures, film and paper */
   page: {
-    cls: "gather", pdf: "Ulana-Productions-Profile.pdf", film: { length: "1:01, with sound" },
+    cls: "sa", pdf: "Ulana-Productions-Profile.pdf", film: { length: "1:01, with sound" },
     open: { alt: "A dancer of ʻori Tahiti in a white pāreu and headdress, arms open, smiling", wide: [2200, 1375], tall: [1440, 1800] },
     believe: ["wide.jpg", "Torches and fire dancers across a lawn at night, guests seated", 1350, 900, "50% 45%"],
     people: ["d-hula.jpg", "A hula dancer in a haku lei, laughing as she dances at night", 900, 1350, "50% 34%"],
